@@ -2,11 +2,11 @@
 
 This section covers HTML as per [the living standard](https://html.spec.whatwg.org/multipage/) in June 2024. Elements from earlier HTML specifications and proprietary elements are not included.
 
-I> ### License Information
-I>
-I> This chapter contains HTML elements, element content categories, and attributes derived from the [HTML Living Standard](https://html.spec.whatwg.org/). The original material is licensed under a [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
-I>
-I> The derived information has been reviewed, edited, reordered, and complemented to the best of the author’s knowledge. This chapter (i.e., this book’s section about HTML) is being released under the same license (CC BY 4.0).
+A> ### License Information
+A>
+A> This chapter contains HTML elements, element content categories, and attributes derived from the [HTML Living Standard](https://html.spec.whatwg.org/). The original material is licensed under a [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+A>
+A> The derived information has been reviewed, edited, reordered, and complemented to the best of the author’s knowledge. This chapter (i.e., this book’s section about HTML) is being released under the same license (CC BY 4.0).
 
 ## Elements
 
@@ -147,7 +147,7 @@ Memorize the void elements, i.e., elements that have no end tag in the HTML synt
 * `track`
 * `wbr`
 
-I> In HTML (i.e., in HTML not following an XML syntax), you write these elements as `<elementname>`, like `<area>`, `<img>`, or `<meta>`. There’s no end tag and no slash.
+A> In HTML (i.e., in HTML not following an XML syntax), you write these elements as `<elementname>`, like `<area>`, `<img>`, or `<meta>`. There’s no end tag and no slash.
 
 ### Elements With Optional Start or End Tags
 
@@ -1077,4 +1077,4 @@ Go over all elements and their attributes, to extend your understanding of HTML 
 | `wbr` | global attributes |
 | autonomous custom elements | global attributes |
 
-I> Whenever you have a question related to HTML, remember to always consult [the HTML specification](https://html.spec.whatwg.org/multipage/) first.
+A> Whenever you have a question related to HTML, remember to always consult [the HTML specification](https://html.spec.whatwg.org/multipage/) first.

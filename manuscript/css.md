@@ -2,15 +2,15 @@
 
 This section covers CSS as per the [CSS Snapshot 2023](https://www.w3.org/TR/css-2023/) as well as CSS working drafts as of June 2024.
 
-I> Identifying and maintaining overviews of CSS selectors, at-rules, and especially properties, including their status and support, is a notoriously difficult task. For CSS properties, the best resource may be the [_List of CSS Properties, Both Proposed and Standard_](https://www.w3.org/Style/CSS/all-properties.en.html), maintained by Bert Bos (W3C). Usually, as in this case, collecting this information requires consulting various specifications, and still comes with a chance of error.
+A> Identifying and maintaining overviews of CSS selectors, at-rules, and especially properties, including their status and support, is a notoriously difficult task. For CSS properties, the best resource may be the [_List of CSS Properties, Both Proposed and Standard_](https://www.w3.org/Style/CSS/all-properties.en.html), maintained by Bert Bos (W3C). Usually, as in this case, collecting this information requires consulting various specifications, and still comes with a chance of error.
 
-I> ### License Information
-I>
-I> This chapter includes information about CSS selectors derived from [_Selectors Level 4_](https://www.w3.org/TR/2022/WD-selectors-4-20221111/), as well as information about CSS properties and their specifications derived from [_List of CSS Properties, Both Proposed and Standard_](https://www.w3.org/Style/CSS/all-properties.en.html).
-I>
-I> [Copyright](https://www.w3.org/policies/) 2022, 2024 [World Wide Web Consortium](https://www.w3.org/). This work is distributed under the [_W3C Software and Document License_](https://www.w3.org/copyright/software-license-2023/) in the hope that it will be useful, but _without any warranty_; without even the implied warranty of _merchantability_ or _fitness for a particular purpose_.
-I>
-I> The derived information has been reviewed, edited, reordered, and complemented to the best of the author’s knowledge.
+A> ### License Information
+A>
+A> This chapter includes information about CSS selectors derived from [_Selectors Level 4_](https://www.w3.org/TR/2022/WD-selectors-4-20221111/), as well as information about CSS properties and their specifications derived from [_List of CSS Properties, Both Proposed and Standard_](https://www.w3.org/Style/CSS/all-properties.en.html).
+A>
+A> [Copyright](https://www.w3.org/policies/) 2022, 2024 [World Wide Web Consortium](https://www.w3.org/). This work is distributed under the [_W3C Software and Document License_](https://www.w3.org/copyright/software-license-2023/) in the hope that it will be useful, but _without any warranty_; without even the implied warranty of _merchantability_ or _fitness for a particular purpose_.
+A>
+A> The derived information has been reviewed, edited, reordered, and complemented to the best of the author’s knowledge.
 
 ## Selectors
 
@@ -690,7 +690,7 @@ Memorize the CSS properties and their specification context, to gain a better se
 | `z-index` | CSS 2.1 |
 | `--*` | CSS Custom Properties for Cascading Variables Module Level 1 |
 
-D> Should a future edition of this book contain more details about CSS properties? For a free book like this, this would work best with support. [Share ideas and signal if you’d like to get involved!](https://github.com/dxsrc/rote-learning-html-css/issues)
+A> Should a future edition of this book contain more details about CSS properties? For a free book like this, this would work best with support. [Share ideas and signal if you’d like to get involved!](https://github.com/dxsrc/rote-learning-html-css/issues)
 
 ## at-Rules
 
@@ -719,4 +719,4 @@ Memorize the CSS at-rules, to explore additional ways of styling documents and a
 * `@supports`
 * `@swash`
 
-I> Whenever you have a question related to CSS, remember to always consult [the CSS specifications](https://www.w3.org/Style/CSS/Overview.en.html) first.
+A> Whenever you have a question related to CSS, remember to always consult [the CSS specifications](https://www.w3.org/Style/CSS/Overview.en.html) first.
