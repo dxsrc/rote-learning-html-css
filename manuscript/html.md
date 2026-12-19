@@ -781,7 +781,7 @@ Memorize all attributes, to be aware of their existence and to develop a sense f
 | `preload` | `audio`, `video` |
 | `readonly` | `input`, `textarea`, form-associated custom elements |
 | `referrerpolicy` | `a`, `area`, `iframe`, `img`, `link`, `script` |
-| `rel` | `a`, `area`, `link` |
+| `rel` | `a`, `area`, `form`, `link` |
 | `required` | `input`, `select`, `textarea` |
 | `reversed` | `ol` |
 | `rows` | `textarea` |
@@ -1009,7 +1009,7 @@ Go over all elements and their attributes, to extend your understanding of HTML 
 | `header` | global attributes |
 | `hgroup` | global attributes |
 | `hr` | global attributes |
-| `html` | `manifest`, global attributes |
+| `html` | global attributes |
 | `i` | global attributes |
 | `iframe` | `allow`, `allowfullscreen`, `height`, `loading`, `name`, `referrerpolicy`, `sandbox`, `src`, `srcdoc`, `width`, global attributes |
 | `img` | `alt`, `crossorigin`, `decoding`, `fetchpriority`, `height`, `ismap`, `loading`, `referrerpolicy`, `src`, `srcset`, `sizes`, `usemap`, `width`, global attributes |
